@@ -1,5 +1,4 @@
-[larger flow]: flow-feature.md
-[standard issue flow]: flow-standard.md
+[Triage docs]: https://github.com/opendatahub-io/odh-dashboard/blob/main/docs/process-definition/triage.md
 [Dev issues]: https://github.com/orgs/opendatahub-io/projects/24/views/1
 [opendatahub-community general issues]: https://github.com/opendatahub-io/opendatahub-community/issues?q=is%3Aissue+is%3Aopen+-label%3Atracker+
 [untriaged label]: https://github.com/opendatahub-io/odh-dashboard/issues?q=is%3Aissue+label%3Auntriaged
@@ -10,9 +9,9 @@
 
 # Triage
 
-## Triage Team
+## Triage Docs
 
-The triage team consists of all the developers associated to the Dashboard. We triage an `Untriaged` issues and determine if it needs UX, if it's a part of a [larger flow] or if it's following the [standard issue flow].
+This is just the triage steps. Please see the [Triage docs] for more information on who and why we triage like this.
 
 ## Triage Steps
 
