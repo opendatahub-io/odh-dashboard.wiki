@@ -11,7 +11,7 @@
 
 ## Triage Docs
 
-This is just the triage steps. Please see the [Triage docs] for more information on who and why we triage like this.
+This is just the triage steps. Please see the [Triage docs] for more information on the state of triaging.
 
 ## Triage Steps
 
