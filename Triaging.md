@@ -37,6 +37,7 @@ This is just the triage steps. Please see the [Triage docs] for more information
      * Move to Dashboard repo if we find one & repeat steps from no1
 3. Make sure everything has a [feature label]
 4. Make sure nothing has [untriaged label]
+   * Make sure we have triaged the ticket properly, run through no1 steps again for each issue
 
 ### Determining Priority
 
