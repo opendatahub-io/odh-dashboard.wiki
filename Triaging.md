@@ -2,6 +2,7 @@
 [Dev issues]: https://github.com/orgs/opendatahub-io/projects/24/views/1
 [opendatahub-community general issues]: https://github.com/opendatahub-io/opendatahub-community/issues?q=is%3Aissue+is%3Aopen+-label%3Atracker+
 [untriaged label]: https://github.com/opendatahub-io/odh-dashboard/issues?q=is%3Aissue+label%3Auntriaged
+[log upstream]: https://github.com/opendatahub-io/odh-dashboard/issues/new/choose
 
 <!-- is:issue is:open -label:"feature/adminui",(other labels)  -->
 <!-- To update, copy all labels and wrap in quotes and prefix with "-label:" -->
@@ -61,10 +62,5 @@ Last reached date: Oct 25th, 2023
    * If it is a Dashboard issue, make sure `Component` "UI" is on the issue (it is okay to leave others)
    * Mark it as `eng` & `groomed` labels (`groomed` gets it off this list, `eng` is for the engineering group instead of say DevOps or QE)
    * If we need additional information, also ping others to answer those questions in the comments of the issue
-   * (bug only) If it is not a CVE or specific manifest issue for RHODS
-        * Open a new tab and keep track of the issue for later
-        * Note: If it's not a bug, it should be handled through other venues and doesn't need to be addressed here
+   * If it’s not a security issue (CVE), ask the reporter to [log upstream]
 3. Now that all issues are reviewed, update the date (see above)
-4. After the meeting; all tabs that you have opened now need to be mirrored in ODH
-   * Create an ODH bug, copy the details as needed over from the RHODS ticket
-   * Log the issue for next triage
