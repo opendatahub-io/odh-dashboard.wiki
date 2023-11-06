@@ -47,7 +47,7 @@ This is just the triage steps. Please see the [Triage docs] for more information
 * `priority/normal` - Standard issue priority, we'll get to it asap
 * `priority/low` - Not something we should prioritize, might get done if someone has a break in the flow
 
-### RHODS
+### Red Hat OpenShift AI
 
 Go to https://issues.redhat.com/secure/Dashboard.jspa?selectPageId=12336315 
 
