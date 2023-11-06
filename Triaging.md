@@ -33,7 +33,7 @@ This is just the triage steps. Please see the [Triage docs] for more information
        * Add a comment why we need the UX assistance
      * Yes: Set to `Dev To Do`
 2. Check on the [opendatahub-community general issues]
-   * Only look at issues after `#133`
+   * Only look at issues after `#138`
    * We are looking for anything Dashboard related
      * Move to Dashboard repo if we find one & repeat steps from no1
 3. Make sure everything has a [feature label]
