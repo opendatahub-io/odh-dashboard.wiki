@@ -20,7 +20,12 @@ This is just the triage steps. Please see the [Triage docs] for more information
    * Determine the future it belongs to
      * Mark with as many `feature/*` labels as needed
      * If no feature, set to `infrastructure`
-   * Does the ticket have a valid [priority](#determining-odh-priority)?
+   * Does the ticket have a valid priority?
+     * Priorities options
+         * `priority/blocker` - This is a critical flow, the next release cannot go out without this fixed
+         * `priority/high` - This is highly important, let us fix this asap; it either is a critical break or a highly undesired flow
+         * `priority/normal` - Standard issue priority, we'll get to it asap
+         * `priority/low` - Not something we should prioritize, might get done if someone has a break in the flow
      * If not, add `priorty/normal` or a more specific priority
      * If yes, is this the right priority for the issue?
    * Do we have enough to understand the goal of the ticket?
@@ -33,19 +38,12 @@ This is just the triage steps. Please see the [Triage docs] for more information
        * Add a comment why we need the UX assistance
      * Yes: Set to `Dev To Do`
 2. Check on the [opendatahub-community general issues]
-   * Only look at issues after `#138`
+   * Only look at issues after `#139`
    * We are looking for anything Dashboard related
      * Move to Dashboard repo if we find one & repeat steps from no1
 3. Make sure everything has a [feature label]
 4. Make sure nothing has [untriaged label]
    * Make sure we have triaged the ticket properly, run through no1 steps again for each issue
-
-#### Determining ODH Priority
-
-* `priority/blocker` - This is a critical flow, the next release cannot go out without this fixed
-* `priority/high` - This is highly important, let us fix this asap; it either is a critical break or a highly undesired flow
-* `priority/normal` - Standard issue priority, we'll get to it asap
-* `priority/low` - Not something we should prioritize, might get done if someone has a break in the flow
 
 ### Red Hat OpenShift AI
 
