@@ -20,7 +20,7 @@ This is just the triage steps. Please see the [Triage docs] for more information
     * Move New => Backlog (if they are old **Close** issue if no longer valid)
 2. Review [ODH below](#ODH) **only for new tickets**
 3. Review [RHODS below](#RHODS) **only for new tickets**
-4. Review ODH Backlog (link incoming)
+4. Review [ODH Backlog](https://github.com/opendatahub-io/odh-dashboard/issues?q=is%3Aissue+is%3Aopen+sort%3Acreated-asc)
 5. Review [RHODS Backlog](https://issues.redhat.com/issues/?filter=12406826)
 
 
