@@ -27,7 +27,7 @@ This is just the triage steps. Please see the [Triage docs] for more information
     * Keep? Assign someone to move issue over to RHOAIENG & close in GitHub
     * Outdated? Close issue with comment on why
 5. Review [RHODS Backlog](https://issues.redhat.com/issues/?filter=12406826)
-    * Keep? Assign someone to move it over to RHOAIENG
+    * Keep? Assign someone to move issue over to RHOAIENG (falls into bucket no1)
     * Outdated? Close issue with comment on why
 
 
