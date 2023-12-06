@@ -17,12 +17,18 @@ This is just the triage steps. Please see the [Triage docs] for more information
 > New objective: Continue to triage & cleanup backlog
 
 1. Review ['Dashboard' RHOAIENG](https://issues.redhat.com/issues/?filter=12426001)
-    * Move New => Backlog (if they are old **Close** issue if no longer valid)
+    * Triage accepted?
+        * Move New => Backlog
+        * Add labels? (TBD)
+    * Outdated? Close issue if it's old
 2. Review [ODH below](#ODH) **only for new tickets**
 3. Review [RHODS below](#RHODS) **only for new tickets**
 4. Review [ODH Backlog](https://github.com/opendatahub-io/odh-dashboard/issues?q=is%3Aissue+is%3Aopen+sort%3Acreated-asc)
+    * Keep? Assign someone to move issue over to RHOAIENG & close in GitHub
+    * Outdated? Close issue with comment on why
 5. Review [RHODS Backlog](https://issues.redhat.com/issues/?filter=12406826)
-
+    * Keep? Assign someone to move it over to RHOAIENG
+    * Outdated? Close issue with comment on why
 
 
 ### ODH
