@@ -16,7 +16,7 @@ This is just the triage steps. Please see the [Triage docs] for more information
 
 > New objective: Continue to triage & cleanup backlog
 
-1. Review 'Dashboard' RHOAIENG
+1. Review ['Dashboard' RHOAIENG](https://issues.redhat.com/issues/?filter=12426001)
     * Move New => Backlog (if they are old **Close** issue if no longer valid)
 2. Review [ODH below](#ODH) **only for new tickets**
 3. Review [RHODS below](#RHODS) **only for new tickets**
