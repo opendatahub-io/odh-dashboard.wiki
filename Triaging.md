@@ -18,19 +18,28 @@ This is just the triage steps. Please see the [Triage docs] for more information
 
 1. Review [ODH below](#ODH) **only for new tickets**
 2. Review [RHOAI Dashboard Triage](https://issues.redhat.com/secure/Dashboard.jspa?selectPageId=12358004) - the goal is to empty all filters
-    * Left side
+    * General triage tips:
+        * Is the ticket understandable? If yes, move out of `New` and into `Backlog`
+            * If not, mark as `needs-info` and tag people (reporter? team lead? etc) with questions
+            * If needs ux, add a label `needs-ux` (TBD if this changes)
+       * Priority (validate and add if not there)
+       * Severity (validate and add if not there)
+       * Are components properly set? (overlapping product needs)
+       * Is the team properly set? Dashboard if us, another component team if them...
+    * Dashboard: Left side
         * `RHOAI Dashboard Triage Gaps`
-            * Goal: cleanup the gaps
-            * Things to fix:
-                * Is the ticket understandable? If yes, move out of `New` and into `Backlog`
-                * Priority (validate and add if not there)
-                * Severity (validate and add if not there)
-                * Are components properly set? (overlapping product needs)
-                * Is the team properly set? Dashboard if us, another component team if them...
+            * **Goal:** cleanup the gaps in tickets and make sure they are logged properly
+            * Fix general triage
         * `RHOAI No Team - Dashboard + Others`
-    * Right side
+            * **Goal:** Cleanup any 2+ component based tickets to make sure it's assigned to a team
+            * Fix by adding a team to the ticket
+    * Dashboard: Right side
         * `RHOAI Dashboard Untriaged (but assigned)`
+            * **Goal:** Make sure tickets are properly triaged if they are assigned
+            * Fix by either removing the assignee and it will fall back into the triage bucket or finalize the general triage
         * `RHOAI Dashboard Untriaged`
+            * **Goal:** General backlog grooming, reduce as we triage
+            * Fix by doing general triage
 4. Review [ODH Backlog](https://github.com/opendatahub-io/odh-dashboard/issues?q=is%3Aissue+is%3Aopen+sort%3Acreated-asc)
     * Keep? Assign someone to move issue over to RHOAIENG & close in GitHub
     * Outdated? Close issue with comment on why
