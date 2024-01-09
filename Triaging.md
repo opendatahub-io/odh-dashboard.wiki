@@ -19,12 +19,13 @@ This is just the triage steps. Please see the [Triage docs] for more information
 1. Review [ODH below](#ODH) **only for new tickets**
 2. Review [RHOAI Dashboard Triage](https://issues.redhat.com/secure/Dashboard.jspa?selectPageId=12358004) - the goal is to empty all filters. 
     > General Jira triage tips:
-    > * Is the ticket understandable? If yes, move out of `New` (needs triage) and into `Backlog` (ready to work on)
-    >     * If not, mark as `needs-info` and tag people (reporter? team lead? etc) with questions (move to `Backlog`)
+    > * Does the ticket have an understandable goal?
+    >     * If not, add label `needs-info` and ask questions as needed to the author / team leads / etc; tag Dashboard Team if no one else to tag
     >     * If needs ux, add a label `needs-ux` (TBD if this changes)
+    > * Move out of `New` (needs triage) and into `Backlog` (triaged) -- we do this for all issues we have reviewed to avoid stalling the backlog
     > * Priority (validate and add if not there)
     > * Severity (validate and add if not there)
-    > * Are components properly set? (overlapping product needs)
+    > * Are components properly set? (overlapping product needs) -- add as many as needed
     > * Is the team properly set? `RHOAI Dashboard` if for our team to work on, another component team if for them...
     * Dashboard: Left side
         * `RHOAI Dashboard Triage Gaps`
