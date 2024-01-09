@@ -44,7 +44,7 @@ This is just the triage steps. Please see the [Triage docs] for more information
     * Keep? Assign someone to move issue over to RHOAIENG & close in GitHub
     * Outdated? Close issue with comment on why
 
-### ODH
+### ODH (deprecated -- log in Jira)
 
 1. Locate all the `Untriaged` issues in the first column of the [Dev Issues] tab, for each issue, do the following items in order:
    * Determine the future it belongs to
@@ -71,6 +71,3 @@ This is just the triage steps. Please see the [Triage docs] for more information
    * Only look at issues after `#142`
    * We are looking for anything Dashboard related
      * Move to Dashboard repo if we find one & repeat steps from no1
-3. Make sure everything has a [feature label]
-4. Make sure nothing has [untriaged label]
-   * Make sure we have triaged the ticket properly, run through no1 steps again for each issue
