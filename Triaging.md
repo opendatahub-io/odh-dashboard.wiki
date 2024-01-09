@@ -17,15 +17,15 @@ This is just the triage steps. Please see the [Triage docs] for more information
 > New objective: Continue to triage & cleanup backlog
 
 1. Review [ODH below](#ODH) **only for new tickets**
-2. Review [RHOAI Dashboard Triage](https://issues.redhat.com/secure/Dashboard.jspa?selectPageId=12358004) - the goal is to empty all filters
-    * General triage tips:
-        * Is the ticket understandable? If yes, move out of `New` and into `Backlog`
-            * If not, mark as `needs-info` and tag people (reporter? team lead? etc) with questions
-            * If needs ux, add a label `needs-ux` (TBD if this changes)
-       * Priority (validate and add if not there)
-       * Severity (validate and add if not there)
-       * Are components properly set? (overlapping product needs)
-       * Is the team properly set? Dashboard if us, another component team if them...
+2. Review [RHOAI Dashboard Triage](https://issues.redhat.com/secure/Dashboard.jspa?selectPageId=12358004) - the goal is to empty all filters. 
+    > General Jira triage tips:
+    > * Is the ticket understandable? If yes, move out of `New` (needs triage) and into `Backlog` (ready to work on)
+    >     * If not, mark as `needs-info` and tag people (reporter? team lead? etc) with questions (move to `Backlog`)
+    >     * If needs ux, add a label `needs-ux` (TBD if this changes)
+    > * Priority (validate and add if not there)
+    > * Severity (validate and add if not there)
+    > * Are components properly set? (overlapping product needs)
+    > * Is the team properly set? `RHOAI Dashboard` if for our team to work on, another component team if for them...
     * Dashboard: Left side
         * `RHOAI Dashboard Triage Gaps`
             * **Goal:** cleanup the gaps in tickets and make sure they are logged properly
