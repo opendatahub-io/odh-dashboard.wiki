@@ -16,20 +16,24 @@ This is just the triage steps. Please see the [Triage docs] for more information
 
 > New objective: Continue to triage & cleanup backlog
 
-1. Review ['Dashboard' RHOAIENG](https://issues.redhat.com/issues/?filter=12426001)
-    * Triage accepted?
-        * Move New => Backlog
-        * Add labels? (TBD)
-    * Outdated? Close issue if it's old
-2. Review [ODH below](#ODH) **only for new tickets**
-3. Review [RHODS below](#RHODS) **only for new tickets**
+1. Review [ODH below](#ODH) **only for new tickets**
+2. Review [RHOAI Dashboard Triage](https://issues.redhat.com/secure/Dashboard.jspa?selectPageId=12358004) - the goal is to empty all filters
+    * Left side
+        * `RHOAI Dashboard Triage Gaps`
+            * Goal: cleanup the gaps
+            * Things to fix:
+                * Is the ticket understandable? If yes, move out of `New` and into `Backlog`
+                * Priority (validate and add if not there)
+                * Severity (validate and add if not there)
+                * Are components properly set? (overlapping product needs)
+                * Is the team properly set? Dashboard if us, another component team if them...
+        * `RHOAI No Team - Dashboard + Others`
+    * Right side
+        * `RHOAI Dashboard Untriaged (but assigned)`
+        * `RHOAI Dashboard Untriaged`
 4. Review [ODH Backlog](https://github.com/opendatahub-io/odh-dashboard/issues?q=is%3Aissue+is%3Aopen+sort%3Acreated-asc)
     * Keep? Assign someone to move issue over to RHOAIENG & close in GitHub
     * Outdated? Close issue with comment on why
-5. Review [RHODS Backlog](https://issues.redhat.com/issues/?filter=12406826)
-    * Keep? Assign someone to move issue over to RHOAIENG (falls into bucket no1)
-    * Outdated? Close issue with comment on why
-
 
 ### ODH
 
@@ -61,21 +65,3 @@ This is just the triage steps. Please see the [Triage docs] for more information
 3. Make sure everything has a [feature label]
 4. Make sure nothing has [untriaged label]
    * Make sure we have triaged the ticket properly, run through no1 steps again for each issue
-
-### RHODS
-
-Go to https://issues.redhat.com/secure/Dashboard.jspa?selectPageId=12336315 
-
-Last reached date: Dec 11th, 2023
-
-1. Open the filter for the issues
-   * Right pane
-   * Scroll to the bottom and click on the issue count link to open up the filter query
-   * Start from the first item on last date we stopped at (see above)
-   * Note: Might be some overlap here, that is intentional to avoid missing things logged after triage on the same day
-2. For each issue, review if it is Dashboard related
-   * If it is a Dashboard issue, make sure `Component` "UI" is on the issue (it is okay to leave others)
-   * Mark it as `eng` & `groomed` labels (`groomed` gets it off this list, `eng` is for the engineering group instead of say DevOps or QE)
-   * If we need additional information, also ping others to answer those questions in the comments of the issue
-   * If it’s not a security issue (CVE), ask the reporter to [log upstream]
-3. Now that all issues are reviewed, update the date (see above)
