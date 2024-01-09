@@ -40,34 +40,18 @@ This is just the triage steps. Please see the [Triage docs] for more information
         * `RHOAI Dashboard Untriaged`
             * **Goal:** General backlog grooming, reduce as we triage
             * Fix by doing general triage
-4. Review [ODH Backlog](https://github.com/opendatahub-io/odh-dashboard/issues?q=is%3Aissue+is%3Aopen+sort%3Acreated-asc)
-    * Keep? Assign someone to move issue over to RHOAIENG & close in GitHub
+3. Review [GitHub Backlog](https://github.com/opendatahub-io/odh-dashboard/issues?q=is%3Aissue+is%3Aopen+sort%3Acreated-asc)
+    * Keep? Assign someone to move issue over to RHOAIENG 'Dashboard' component & close in GitHub
     * Outdated? Close issue with comment on why
 
 ### ODH (deprecated -- log in Jira)
 
 1. Locate all the `Untriaged` issues in the first column of the [Dev Issues] tab, for each issue, do the following items in order:
-   * Determine the future it belongs to
-     * Mark with as many `feature/*` labels as needed
-     * If no feature, set to `infrastructure`
-   * Does the ticket have a valid priority?
-     * Priorities options
-         * `priority/blocker` - This is a critical flow, the next release cannot go out without this fixed
-         * `priority/high` - This is highly important, let us fix this asap; it either is a critical break or a highly undesired flow
-         * `priority/normal` - Standard issue priority, we'll get to it asap
-         * `priority/low` - Not something we should prioritize, might get done if someone has a break in the flow
-     * If not, add `priorty/normal` or a more specific priority
-     * If yes, is this the right priority for the issue?
    * Do we have enough to understand the goal of the ticket?
-     * No?
-       * Request more from the Author - add `needs-info` label
-       * Set to `Dev To Do` & **move on to the next issue**
-   * Does it have a clear UX solution?
-     * No?
-       * Set to `UX Backlog`
-       * Add a comment why we need the UX assistance
-     * Yes: Set to `Dev To Do`
+       * If not, ask more from the author
+       * If yes, Assign someone to move issue over to RHOAIENG 'Dashboard' component & close in GitHub
 2. Check on the [opendatahub-community general issues]
    * Only look at issues after `#142`
-   * We are looking for anything Dashboard related
-     * Move to Dashboard repo if we find one & repeat steps from no1
+   * Do we have enough to understand the goal of the ticket?
+       * If not, ask more from the author
+       * If yes, Assign someone to move issue over to RHOAIENG 'Dashboard' component & close in GitHub
