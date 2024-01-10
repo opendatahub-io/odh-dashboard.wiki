@@ -16,7 +16,7 @@ This is just the triage steps. Please see the [Triage docs] for more information
 
 > New objective: Continue to triage & cleanup backlog
 
-1. Review [ODH below](#ODH) **only for new tickets**
+1. Review [ODH below](#odh-deprecated----log-in-jira) **only for new tickets**
 2. Review [RHOAI Dashboard Triage](https://issues.redhat.com/secure/Dashboard.jspa?selectPageId=12358004) - the goal is to empty all filters. 
     > General Jira triage tips:
     > * Does the ticket have an understandable goal?
