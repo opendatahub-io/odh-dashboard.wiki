@@ -22,6 +22,7 @@ This is just the triage steps. Please see the [Triage docs] for more information
     > * Does the ticket have an understandable goal?
     >     * If not, add label `needs-info` and ask questions as needed to the author / team leads / etc; tag Dashboard Team if no one else to tag
     >     * If needs ux, add a label `needs-ux` (TBD if this changes)
+    >     * If a good first issue, label as `good-first-issue` so we can onboard with these tickets later
     > * Move out of `New` (needs triage) and into `Backlog` (triaged) -- we do this for all issues we have reviewed to avoid stalling the backlog
     > * Priority (validate and add if not there)
     > * Severity (validate and add if not there)
