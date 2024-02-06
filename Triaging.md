@@ -39,6 +39,9 @@ This is just the triage steps. Please see the [Triage docs] for more information
         * `RHOAI Dashboard Untriaged (but assigned)`
             * **Goal:** Make sure tickets are properly triaged if they are assigned
             * Fix by either removing the assignee and it will fall back into the triage bucket or finalize the general triage
+        * `RHOAI Dashboard Untriaged (recently logged)`
+            * **Goal:** Look at the recently logged tickets to help us stay on the "latest" as we work through the backlog
+            * Fix by doing general triage
         * `RHOAI Dashboard Untriaged`
             * **Goal:** General backlog grooming, reduce as we triage
             * Fix by doing general triage
