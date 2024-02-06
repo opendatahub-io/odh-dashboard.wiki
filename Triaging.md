@@ -19,7 +19,7 @@ This is just the triage steps. Please see the [Triage docs] for more information
 1. Review [ODH below](#odh-deprecated----log-in-jira) **only for new tickets**
 2. Review [RHOAI Dashboard Triage](https://issues.redhat.com/secure/Dashboard.jspa?selectPageId=12358004) - the goal is to empty all filters. 
     > General Jira triage tips:
-    > * Assign a scrum: `dashboard_scrum`, `dashboard_pipeline_scrum`, `quality_initiative`
+    > * Assign a scrum as a label; one of `dashboard_scrum`, `dashboard_pipeline_scrum`, `quality_initiative`
     > * Does the ticket have an understandable goal?
     >     * If not, add label `needs-info` and ask questions as needed to the author / team leads / etc; tag Dashboard Team if no one else to tag
     >     * If needs ux, add a label `needs-ux` (TBD if this changes)
