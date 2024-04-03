@@ -57,7 +57,7 @@ This is just the triage steps. Please see the [Triage docs] for more information
        * If not, ask more from the author
        * If yes, Assign someone to move issue over to RHOAIENG 'Dashboard' component & close in GitHub
 2. Check on the [opendatahub-community general issues]
-   * Only look at issues after `#149`
+   * Only look at issues after `#150`
    * Do we have enough to understand the goal of the ticket?
        * If not, ask more from the author
        * If yes, Assign someone to move issue over to RHOAIENG 'Dashboard' component & close in GitHub
