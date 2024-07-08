@@ -10,6 +10,13 @@
 
 # Triage
 
+## **This page is deprecated.** [The process is in confluence](https://spaces.redhat.com/display/RHODS/Dashboard+Triage).
+
+Content below may be added to the confluence at some point, but currently there is no motion in those areas so it's not being performed today.
+
+---
+
+
 This is just the triage steps. Please see the [Triage docs] for more information on the state of triaging.
 
 ## Triage Steps
@@ -17,35 +24,7 @@ This is just the triage steps. Please see the [Triage docs] for more information
 > New objective: Continue to triage & cleanup backlog
 
 1. Review [ODH below](#odh-deprecated----log-in-jira) **only for new tickets**
-2. Review [RHOAI Dashboard Triage](https://issues.redhat.com/secure/Dashboard.jspa?selectPageId=12358004) - the goal is to empty all filters. 
-    > General Jira triage tips:
-    > * Assign a scrum as a label; one of `dashboard_scrum`, `dashboard_pipeline_scrum`, `quality_initiative`
-    > * Does the ticket have an understandable goal?
-    >     * If not, add label `needs-info` and ask questions as needed to the author / team leads / etc; tag Dashboard Team if no one else to tag
-    >     * If needs ux, add a label `needs-ux` (TBD if this changes)
-    >     * If a good first issue, label as `good-first-issue` so we can onboard with these tickets later
-    > * Move out of `New` (needs triage) and into `Backlog` (triaged) -- we do this for all issues we have reviewed to avoid stalling the backlog
-    > * Priority (validate and add if not there)
-    > * Severity (validate and add if not there)
-    > * Are components properly set? (overlapping product needs) -- add as many as needed
-    > * Is the team properly set? `RHOAI Dashboard` if for our team to work on, another component team if for them...
-    * Dashboard: Left side
-        * `RHOAI Dashboard Triage Gaps`
-            * **Goal:** cleanup the gaps in tickets and make sure they are logged properly
-            * Fix general triage
-        * `RHOAI No Team - Dashboard + Others`
-            * **Goal:** Cleanup any 2+ component based tickets to make sure it's assigned to a team
-            * Fix by adding a team to the ticket
-        * `RHOAI Dashboard Untriaged (recently logged)`
-            * **Goal:** Look at the recently logged tickets to help us stay on the "latest" as we work through the backlog
-            * Fix by doing general triage
-    * Dashboard: Right side
-        * `RHOAI Dashboard Untriaged (but assigned)`
-            * **Goal:** Make sure tickets are properly triaged if they are assigned
-            * Fix by either removing the assignee and it will fall back into the triage bucket or finalize the general triage
-        * `RHOAI Dashboard Untriaged`
-            * **Goal:** General backlog grooming, reduce as we triage
-            * Fix by doing general triage
+2. **Moved and updated in [confluence](https://spaces.redhat.com/display/RHODS/Dashboard+Triage)**
 3. Review [GitHub Backlog](https://github.com/opendatahub-io/odh-dashboard/issues?q=is%3Aissue+is%3Aopen+sort%3Acreated-asc)
     * Keep? Assign someone to move issue over to RHOAIENG 'Dashboard' component & close in GitHub
     * Outdated? Close issue with comment on why
